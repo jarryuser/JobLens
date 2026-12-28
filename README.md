@@ -136,7 +136,7 @@ Python 3.12+, PostgreSQL 17, psycopg 3, Pydantic 2 и pycountry
 
 [GitHub Actions](.github/workflows/ci.yml) проверяет Python 3.12 и 3.13 с PostgreSQL 17: все тесты, Ruff, сборку и установку wheel; workflow запускается при push, pull_request и вручную
 
-[Описание CI и состава репозитория](docs/ci.md) содержит локальные команды, правила включения файлов и статус проверки; первый запуск на GitHub предстоит после размещения проекта
+[Описание CI и состава репозитория](docs/ci.md) содержит локальные команды, правила включения файлов и статус проверки; [первый запуск на GitHub](https://github.com/jarryuser/JobLens/actions/runs/52387823981) прошёл на обеих версиях Python
 
 ```bash
 uv run ruff check .
