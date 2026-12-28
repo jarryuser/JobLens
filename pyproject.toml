@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling>=1.26,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "joblens"
+version = "0.1.0"
+description = "Explainable vacancy imports with conservative deduplication"
+requires-python = ">=3.12"
+dependencies = ["psycopg[binary]>=3.2,<4", "pydantic>=2.10,<3", "pycountry>=24.6,<27"]
+
+[project.scripts]
+joblens = "joblens.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.3,<10", "ruff>=0.9,<1"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/joblens"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["integration: requires a dedicated PostgreSQL database"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

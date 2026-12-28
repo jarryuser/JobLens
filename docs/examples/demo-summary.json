@@ -1,0 +1,128 @@
+{
+  "status": "succeeded",
+  "network_used": false,
+  "steps": 37,
+  "base_counts": {
+    "import_runs": 16,
+    "source_records": 10,
+    "record_versions": 13,
+    "jobs": 9
+  },
+  "counts": {
+    "import_runs": 18,
+    "source_records": 15,
+    "record_versions": 18,
+    "jobs": 14
+  },
+  "profile_scenarios": {
+    "unknown": {
+      "counts": {
+        "match": 0,
+        "mismatch": 0,
+        "unknown": 5
+      },
+      "roles": {
+        "residence": {
+          "status": "unknown",
+          "reason_code": "residence_unknown",
+          "reason_status": "unknown"
+        },
+        "specific_authorization": {
+          "status": "unknown",
+          "reason_code": "work_authorization_unknown",
+          "reason_status": "unknown"
+        },
+        "residence_authorization": {
+          "status": "unknown",
+          "reason_code": "work_authorization_unknown",
+          "reason_status": "unknown"
+        },
+        "visits_as_required": {
+          "status": "unknown",
+          "reason_code": "office_visits_unknown",
+          "reason_status": "unknown"
+        },
+        "visits_regular": {
+          "status": "unknown",
+          "reason_code": "office_visits_unknown",
+          "reason_status": "unknown"
+        }
+      },
+      "csv_rows": 13
+    },
+    "positive": {
+      "counts": {
+        "match": 4,
+        "mismatch": 0,
+        "unknown": 1
+      },
+      "roles": {
+        "residence": {
+          "status": "match",
+          "reason_code": "residence_match",
+          "reason_status": "match"
+        },
+        "specific_authorization": {
+          "status": "match",
+          "reason_code": "work_authorization_match",
+          "reason_status": "match"
+        },
+        "residence_authorization": {
+          "status": "match",
+          "reason_code": "work_authorization_match",
+          "reason_status": "match"
+        },
+        "visits_as_required": {
+          "status": "unknown",
+          "reason_code": "office_visits_unknown",
+          "reason_status": "unknown"
+        },
+        "visits_regular": {
+          "status": "match",
+          "reason_code": "office_visits_match",
+          "reason_status": "match"
+        }
+      },
+      "csv_rows": 13
+    },
+    "negative": {
+      "counts": {
+        "match": 0,
+        "mismatch": 5,
+        "unknown": 0
+      },
+      "roles": {
+        "residence": {
+          "status": "mismatch",
+          "reason_code": "residence_mismatch",
+          "reason_status": "mismatch"
+        },
+        "specific_authorization": {
+          "status": "mismatch",
+          "reason_code": "work_authorization_mismatch",
+          "reason_status": "mismatch"
+        },
+        "residence_authorization": {
+          "status": "mismatch",
+          "reason_code": "work_authorization_mismatch",
+          "reason_status": "mismatch"
+        },
+        "visits_as_required": {
+          "status": "mismatch",
+          "reason_code": "office_visits_mismatch",
+          "reason_status": "mismatch"
+        },
+        "visits_regular": {
+          "status": "mismatch",
+          "reason_code": "office_visits_mismatch",
+          "reason_status": "mismatch"
+        }
+      },
+      "csv_rows": 6
+    }
+  },
+  "baseline_rows": 8,
+  "hide_applied_rows": 7,
+  "conflict_rows": 7,
+  "restored_rows": 8
+}
